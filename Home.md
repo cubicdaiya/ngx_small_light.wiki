@@ -25,4 +25,4 @@ sudo make install
 
 ## Configuration
 
-The [configuration guide](Configuration) explains how to describe a configuration to nginx.conf and configuratve parameters.
+The [configuration guide](wiki/Configuration) explains how to describe a configuration to nginx.conf and configuratve parameters.
