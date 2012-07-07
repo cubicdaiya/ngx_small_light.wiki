@@ -93,7 +93,7 @@ ngx_small_light can name comma-delimited parameters with the 'small_light_define
 
 ```nginx
 small_light_pattern_define small dw=120,dh=120,q=80,e=imagemagick,jpeghint=y;
-``` 
+```
 
 If above line is added to some server context in nginx.conf, following two URL returns same response.
 
