@@ -20,27 +20,27 @@ server {
 
 ## Directives
 
-### ngx_small_light
+### small_light
 
-|Syntax |ngx_small_light on OR off|
+|Syntax |small_light on OR off|
 |---------|-----------|
 |Default|off|
 |Context|server|
 
 This directive sets whether ngx_small_light is enabled in a server context.
 
-### ngx_small_light_material_dir
+### small_light_material_dir
 
-|Syntax|ngx_small_light_material_dir $material_dir_path|
+|Syntax|small_light_material_dir $material_dir_path|
 |---------|-----------|
 |Default||
 |Context|server|
 
 This directive assigns the directory for embedded icon images.
 
-### ngx_small_light_pattern_define
+### small_light_pattern_define
 
-|Syntax |ngx_small_light_pattern_define $pattern_name $parameters|
+|Syntax |small_light_pattern_define $pattern_name $parameters|
 |---------|-----------|
 |Default||
 |Context|server|
@@ -86,3 +86,18 @@ Types of each parameter is following.
 |number|number|
 |color|rrggbb(aa)|
 |string|string|
+
+## Named Pattern
+
+ngx_small_light can name comma-delimited parameters with the 'small_light_define_patern'.
+
+```nginx
+small_light_pattern_define small dw=120,dh=120,q=80,e=imagemagick,jpeghint=y;
+``` 
+
+If above line is added to some server context in nginx.conf, following two URL returns same response.
+
+```nginx
+http://$host:$port/small_light(p=small)/img/image.jpg
+http://$host:$port/small_light(dw=120,dh=120,q=80,e=imagemagick,jpeghint=y)/img/image.jpg
+```
