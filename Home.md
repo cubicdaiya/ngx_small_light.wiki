@@ -23,6 +23,26 @@ make
 sudo make install
 ```
 
+## Quick Start
+
+Add following configuration to some server context in nginx.conf and start Nginx.
+
+```nginx
+small_light on;
+location ~ small_light[^/]*/(.+)$ {
+    set $file $1;
+    rewrite ^ /$file;
+}
+```
+
+If you can get the original image of image.jpeg from following URL,
+
+http://$host:$port/img/image.jpg
+
+you will be able to get the converted image of image.jpeg from following URL.
+
+http://$host:$port/small_light(dw=300,dh=300)/img/image.jpg
+
 ## Configuration
 
-The [configuration guide](wiki/Configuration) explains how to describe a configuration to nginx.conf and configuratve parameters.
+The [configuration guide](wiki/Configuration) explains how to describe a configuration to nginx.conf and about configuratve parameters.

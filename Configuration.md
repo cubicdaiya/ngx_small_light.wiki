@@ -46,6 +46,3 @@ This directive assigns the directory for embedded icon images.
 |Context|server|
 
 This directive names sets of parameter.
-
-
-
