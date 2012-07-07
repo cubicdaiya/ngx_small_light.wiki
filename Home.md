@@ -37,11 +37,15 @@ location ~ small_light[^/]*/(.+)$ {
 
 If you can get the original image of image.jpeg from following URL,
 
+```
 http://$host:$port/img/image.jpg
+```
 
 you will be able to get the converted image of image.jpeg from following URL.
 
+```
 http://$host:$port/small_light(dw=300,dh=300)/img/image.jpg
+```
 
 ## Configuration
 
