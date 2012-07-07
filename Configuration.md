@@ -50,7 +50,7 @@ This directive names comma-delimited parameters.
 ## Parameters
 
 |Parameter|Type|Default|Description|
-|---------|-----------|
+|---------|-----------|-----------|-----------|
 |sx|coord||source x coordinate|
 |sy|coord||source y coordinate|
 |sw|coord||source witdh|
