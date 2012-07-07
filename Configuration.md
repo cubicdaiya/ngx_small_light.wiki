@@ -97,5 +97,7 @@ small_light_pattern_define small dw=120,dh=120,q=80,e=imagemagick,jpeghint=y;
 
 If above line is added to some server context in nginx.conf, following two URL returns same response.
 
-* http://$host:$port/small_light(p=small)/img/image.jpg
-* http://$host:$port/small_light(dw=120,dh=120,q=80,e=imagemagick,jpeghint=y)/img/image.jpg
+```
+http://$host:$port/small_light(p=small)/img/image.jpg
+http://$host:$port/small_light(dw=120,dh=120,q=80,e=imagemagick,jpeghint=y)/img/image.jpg
+```
