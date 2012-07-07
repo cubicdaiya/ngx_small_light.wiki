@@ -31,7 +31,7 @@ This directive sets whether ngx_small_light is enabled in a server context.
 
 ### ngx_small_light_material_dir
 
-|Syntax |ngx_small_light_material_dir $material_dir_path|
+|Syntax|ngx_small_light_material_dir $material_dir_path|
 |---------|-----------|
 |Default||
 |Context|server|
@@ -45,4 +45,44 @@ This directive assigns the directory for embedded icon images.
 |Default||
 |Context|server|
 
-This directive names sets of parameter.
+This directive names comma-delimited parameters.
+
+## Parameters
+
+|Parameter|Type|Default|Description|
+|---------|-----------|
+|sx|coord||source x coordinate|
+|sy|coord||source y coordinate|
+|sw|coord||source witdh|
+|sh|coord||source height|
+|dx|coord|sx|destination x coordinate|
+|dy|coord|sy|destination y coordinate|
+|dw|coord|sw|destination width|
+|dh|coord|sh|destination height|
+|da|char|l|destination aspect ratio contol|
+|ds|char|n|destination scaling control|
+|cw|number||canvas width|
+|ch|number||canvas height|
+|cc|color|000000|canvas color|
+|bw|number||border width|
+|bh|number||border height|
+|pt|char|n|pass through cntrol|
+|q|number||quality|
+|of|string||output format|
+|inhexif|char||inherit exif|
+|info|number|0|transformation description(this parameter is not used)|
+|p|string||named pattern of comma-delimited parameters|
+|e|string|imagemagick|engine name|
+|sharpen|string||radius,sigma|
+|unsharp|string||radius,sigma,amount,threshold|
+|blur|string||radius,sigma|
+
+Types of each parameter is following.
+
+|Type|Description|
+|---------|-----------|
+|coord|coordicante or pixel. percent when appeinding 'p'|
+|char|character|
+|number|number|
+|color|rrggbb(aa)|
+|string|string|
