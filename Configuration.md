@@ -31,7 +31,7 @@ This directive sets whether ngx_small_light is enabled in a server context.
 
 ### ngx_small_light_material_dir
 
-|Syntax |ngx_small_light_material_dir {$material_dir_path}|
+|Syntax |ngx_small_light_material_dir $material_dir_path|
 |---------|-----------|
 |Default||
 |Context|server|
@@ -40,7 +40,7 @@ This directive assigns the directory for embedded icon images.
 
 ### ngx_small_light_pattern_define
 
-|Syntax |ngx_small_light_pattern_define {$pattern_name} {$parameters}|
+|Syntax |ngx_small_light_pattern_define $pattern_name $parameters|
 |---------|-----------|
 |Default||
 |Context|server|
