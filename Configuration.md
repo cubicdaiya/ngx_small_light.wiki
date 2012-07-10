@@ -76,6 +76,9 @@ This directive names comma-delimited parameters.
 |sharpen|string||radius,sigma|
 |unsharp|string||radius,sigma,amount,threshold|
 |blur|string||radius,sigma|
+|embedicon|string||embedded icon file in 'small_light_material_dir'|
+|ix|number|0|embedded icon x coordinate|
+|iw|number|0|embedded icon y coordinate|
 
 Types of each parameter is following.
 
