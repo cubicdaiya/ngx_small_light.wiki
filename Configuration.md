@@ -9,7 +9,7 @@ server {
 
     small_light on;
     small_light_pattern_define msize dw=500,dh=500,da=l,q=95,e=imagemagick,jpeghint=y;
-    small_light_pattern_define ssize dw=120,dh=120,da=l,q=95,e=imagemagick,jpeghint=y;
+    small_light_pattern_define ssize dw=120,dh=120,da=l,q=95,e=imlib2,jpeghint=y;
 
     location ~ small_light[^/]*/(.+)$ {
         set $file $1;
@@ -47,6 +47,15 @@ This directive assigns the directory for embedded icon images.
 
 This directive names comma-delimited parameters.
 
+### small_light_imlib2_temp_dir
+
+|Syntax |small_light_imlib2_temp_dir path [ level1 [ level2 [ level3 ]]] |
+|---------|-----------|
+|Default|/tmp 1 2 0|
+|Context|server|
+
+This directive assigns the directory for temporary file for Imlib2 processing.
+
 ## Parameters
 
 |Parameter|Type|Default|Description|
@@ -69,7 +78,6 @@ This directive names comma-delimited parameters.
 |pt|char|n|pass through cntrol|
 |q|number||quality|
 |of|string||output format|
-|inhexif|char||inherit exif|
 |info|number|0|transformation description(this parameter is not used)|
 |p|string||named pattern of comma-delimited parameters|
 |e|string|imagemagick|engine name|

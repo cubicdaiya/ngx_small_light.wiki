@@ -11,6 +11,7 @@ Before install ngx_small_light( and nginx), install following dependencies.
 
  * [PCRE](http://www.pcre.org/)
  * [ImageMagick](http://www.imagemagick.org/script/index.php)
+ * [Imlib2](http://docs.enlightenment.org/api/imlib2/html/)
 
 ### Install ngx_small_light
 
