@@ -24,6 +24,12 @@ make
 sudo make install
 ```
 
+If you want to enable Imlib2 in ngx_small_light, add '--with-imlib2' when executing setup.
+
+```sh
+./setup --with-imlib2
+```
+
 ## Quick Start
 
 Add following configuration to some server context in nginx.conf and start Nginx.
