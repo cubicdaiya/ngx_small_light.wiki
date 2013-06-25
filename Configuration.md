@@ -8,8 +8,8 @@ server {
     server_name localhost;
 
     small_light on;
-    small_light_pattern_define msize dw=500,dh=500,da=l,q=95,e=imagemagick,jpeghint=y;
-    small_light_pattern_define ssize dw=120,dh=120,da=l,q=95,e=imlib2,jpeghint=y;
+    small_light_pattern_define msize dw=500,dh=500;
+    small_light_pattern_define ssize dw=120,dh=120;
 
     location ~ small_light[^/]*/(.+)$ {
         set $file $1;
