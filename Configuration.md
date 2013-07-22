@@ -50,9 +50,9 @@ This directive names comma-delimited parameters.
 
 ### small_light_imlib2_temp_dir
 
-|Syntax |small_light_imlib2_temp_dir path [ level1 [ level2 [ level3 ]]] |
+|Syntax |small_light_imlib2_temp_dir path [ level1 [ level2 ]] |
 |---------|-----------|
-|Default|/tmp 1 2 0|
+|Default|/tmp 1 2|
 |Context|server|
 
 This directive assigns the directory for temporary file for Imlib2 processing.
