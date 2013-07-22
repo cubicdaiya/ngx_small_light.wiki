@@ -50,7 +50,7 @@ This directive names comma-delimited parameters.
 
 ### small_light_imlib2_temp_dir
 
-|Syntax |small_light_imlib2_temp_dir path [ level1 [ level2 ]] |
+|Syntax |small_light_imlib2_temp_dir path [ level1 [ level2 [ level 3]]] |
 |---------|-----------|
 |Default|/tmp 1 2|
 |Context|server|
