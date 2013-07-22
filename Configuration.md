@@ -8,8 +8,9 @@ server {
     server_name localhost;
 
     small_light on;
-    small_light_pattern_define msize dw=500,dh=500,da=l,q=95,e=imagemagick,jpeghint=y;
-    small_light_pattern_define ssize dw=120,dh=120,da=l,q=95,e=imlib2,jpeghint=y;
+    small_light_pattern_define lsize dw=500,dh=500,da=l,q=95,e=imagemagick,jpeghint=y;
+    small_light_pattern_define msize dw=120,dh=120,da=l,q=95,e=imlib2,jpeghint=y;
+    small_light_pattern_define ssize dw=60,dh=60,da=l,q=95,e=gd;
 
     location ~ small_light[^/]*/(.+)$ {
         set $file $1;
@@ -78,9 +79,9 @@ This directive assigns the directory for temporary file for Imlib2 processing.
 |pt|char|n|pass through cntrol|
 |q|number||quality|
 |of|string||output format|
-|info|number|0|transformation description(this parameter is not used)|
+|info|number|0|transformation description(this parameter is disabled)|
 |p|string||named pattern of comma-delimited parameters|
-|e|string|imagemagick|engine name|
+|e|string|imagemagick|engine name(imagemagick, imlib2, gd)|
 |sharpen|string||radius,sigma|
 |unsharp|string||radius,sigma,amount,threshold|
 |blur|string||radius,sigma|
