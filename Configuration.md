@@ -88,6 +88,8 @@ This directive assigns the directory for temporary file for Imlib2 processing.
 |embedicon|string||embedded icon file in 'small_light_material_dir'|
 |ix|number|0|embedded icon x coordinate|
 |iw|number|0|embedded icon y coordinate|
+|jpeghint|char|n|enable jpeg down scale|
+|angle|number|0|angle of rotation(90, 180, 270)|
 
 Types of each parameter is following.
 
