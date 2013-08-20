@@ -79,7 +79,6 @@ This directive assigns the directory for temporary file for Imlib2 processing.
 |pt|char|n|pass through cntrol|
 |q|number||quality|
 |of|string||output format|
-|info|number|0|transformation description(this parameter is disabled)|
 |p|string||named pattern of comma-delimited parameters|
 |e|string|imagemagick|engine name(imagemagick, imlib2, gd)|
 |sharpen|string||radius,sigma|
