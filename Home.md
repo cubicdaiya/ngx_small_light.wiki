@@ -59,3 +59,11 @@ http://$host:$port/small_light(dw=300,dh=300)/img/image.jpg
 ## Configuration
 
 The [configuration guide](wiki/Configuration) explains how to describe a configuration to nginx.conf and about configuratve parameters.
+
+## Supporting Formats
+
+ngx_small_light supports JPEG, GIF, PNG.
+But the translation by Imlib2 does not support to writing GIF-image.
+Because Imlib2 has the function for loading GIF-image but does not have the function for saving.
+
+So ``of=gif`` and ``e=imlib2`` are not enable to specify at once.
