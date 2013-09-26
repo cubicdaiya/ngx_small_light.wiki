@@ -67,3 +67,5 @@ But the translation by Imlib2 does not support to writing GIF-image.
 Because Imlib2 has the function for loading GIF-image but does not have the function for saving.
 
 So ``of=gif`` and ``e=imlib2`` are not enable to specify at once.
+
+If these are specified, ngx_small_light return 415(Unsupported Media Type).
