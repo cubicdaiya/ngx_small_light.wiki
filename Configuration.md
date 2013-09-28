@@ -29,6 +29,18 @@ server {
 
 This directive sets whether ngx_small_light is enabled in a server context.
 
+### small_light_getparam_mode
+
+|Syntax |small_light_getparam_mode on OR off|
+|---------|-----------|
+|Default|off|
+|Context|server|
+
+This directive sets whether converting-image is enabled by GET parameters 
+instead of a specific pattern-url of small_light(e.g. ``/small_light(dw=200,dh=200)``).
+At the expense of it, a specific pattern-url of small_light is disabled. 
+But you need to set both **small_light** and **small_light_getparam_mode** 'on' to enable the feature of this directive.
+
 ### small_light_material_dir
 
 |Syntax|small_light_material_dir $material_dir_path|
@@ -110,6 +122,6 @@ small_light_pattern_define small dw=120,dh=120,q=80,e=imagemagick,jpeghint=y;
 If above line is added to some server context in nginx.conf, following two URLs return same response.
 
 ```
-http://$host:$port/small_light(p=small)/img/image.jpg
-http://$host:$port/small_light(dw=120,dh=120,q=80,e=imagemagick,jpeghint=y)/img/image.jpg
+http://$host:$port/small_light(p=lsize)/img/image.jpg
+http://$host:$port/small_light(dw=500,dh=500,da=l,q=95,e=imagemagick,jpeghint=y)/img/image.jpg
 ```

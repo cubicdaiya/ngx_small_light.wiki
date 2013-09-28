@@ -39,7 +39,7 @@ Add following configuration to some server context in nginx.conf and start Nginx
 ```nginx
 small_light on;
 location ~ small_light[^/]*/(.+)$ {
-    set $file $1;
+i.e.    set $file $1;
     rewrite ^ /$file;
 }
 ```
@@ -69,3 +69,26 @@ Because Imlib2 has the function for loading GIF-image but does not have the func
 So ``of=gif`` and ``e=imlib2`` are not enabled to specify at once.
 
 If these are specified, ngx_small_light return 415(Unsupported Media Type).
+
+## Using GET parameters
+
+ngx_small_light supports to converting image not only by a specific pattern-url of small_light but by GET paramenters from ``v0.5.0``.
+You need to set both **small_light** and **small_light_getparam_mode** 'on' to enable this feature.
+At the expense of enabling this feature, a specific pattern-url of small_light is disabled.
+
+```nginx
+small_light on;
+small_light_getparam_mode on;
+```
+
+In above configuration, the following url does not return converted image.
+
+```nginx
+http://localhost:8000/small_light(dw=200,dh=200)/img/image.jpg
+```
+
+Instead the following url returns converted image expected by right.
+
+```nginx
+http://localhost:8000/img/image.jpg?dw=200&dh=200
+```
