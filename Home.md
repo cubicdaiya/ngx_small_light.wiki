@@ -72,7 +72,7 @@ If these are specified, ngx_small_light return 415(Unsupported Media Type).
 
 ## Using GET parameters
 
-ngx_small_light supports to converting image not only by a specific pattern-url of small_light but by GET paramenters from ``v0.5.0``.
+ngx_small_light supports to convert image not only by a specific pattern-url of small_light but by GET paramenters from ``v0.5.0``.
 You need to set both **small_light** and **small_light_getparam_mode** 'on' to enable this feature.
 At the expense of enabling this feature, a specific pattern-url of small_light is disabled.
 
