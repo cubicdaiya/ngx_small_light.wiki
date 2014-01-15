@@ -1,7 +1,7 @@
 # ngx_small_light
 
-ngx_small_light is a dynamic image transformation module for Nginx.
-And ngx_small_light is written for using as the same way as [mod_small_light](http://code.google.com/p/smalllight/) as possible in Nginx.(mod_small_light is a Apache module)
+ngx_small_light is a dynamic image transformation module for nginx.
+And ngx_small_light is written for using as the same way as [mod_small_light](http://code.google.com/p/smalllight/) as possible in nginx.(mod_small_light is a Apache module)
 
 ## Install
 
@@ -34,7 +34,7 @@ If you want to enable the libraries expect ImageMagick in ngx_small_light, add f
 
 ## Quick Start
 
-Add following configuration to some server context in nginx.conf and start Nginx.
+Add following configuration to some server context in nginx.conf and start nginx.
 
 ```nginx
 small_light on;
