@@ -68,6 +68,16 @@ This directive names comma-delimited parameters.
 
 This directive assigns the directory for temporary file for Imlib2 processing.
 
+### small_light_buffer
+
+|Syntax |small_light_buffer size|
+|---------|-----------|
+|Default|1M|
+|Context|server|
+
+This directive assigns the maximum size of the buffer for reading images
+when Content-Length is not set in response headers.
+
 ## Parameters
 
 |Parameter|Type|Default|Description|
