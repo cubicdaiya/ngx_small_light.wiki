@@ -63,8 +63,8 @@ The [configuration guide](wiki/Configuration) explains how to describe a configu
 
 ## Supporting Formats
 
-ngx_small_light supports JPEG, GIF, PNG, WebP(only Output-Format).
-But the translation by Imlib2 does not support to writing GIF-image and WebP-image.
+ngx_small_light supports JPEG, GIF, PNG, WebP(only writing).
+But the translation by Imlib2 does not support to write GIF-image and WebP-image.
 Because Imlib2 has the function for loading GIF-image and WebP-image but does not have the function for saving.
 
 So ``of=gif`` and ``e=imlib2`` are not enabled to specify at once.
