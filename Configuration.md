@@ -1,4 +1,3 @@
-
 ## Configuration Example
 
 ```nginx
@@ -99,7 +98,7 @@ when Content-Length is not set in response headers.
 |bh|number||border height|
 |pt|char|n|pass through cntrol|
 |q|number||quality|
-|of|string||output format|
+|of|string||output format(jpg, gif, png, webp)|
 |p|string||named pattern of comma-delimited parameters|
 |e|string|imagemagick|engine name(imagemagick, imlib2, gd)|
 |sharpen|string||radius,sigma|
