@@ -95,3 +95,15 @@ Instead the following url returns converted image expected by right.
 ```nginx
 http://localhost:8000/img/image.jpg?dw=200&dh=200
 ```
+
+## Optimizing Tips
+
+When the output format is JPEG and image-converting engine is ImageMagick or Imlib2,
+you may give 'y' to the parameter `jpeghint`. The speed of processing images is improved dramatically.
+
+And when image-converting engine is ImageMagick, giving 1 to `OMP_NUM_THREADS` in `nginx.conf` is recommended strongly.
+Because OpenMP is enabled in ImageMagick by default and ImageMagick enabled OpenMP is very slow on multi-process environment.
+
+```
+env OMP_NUM_THREADS=1;
+```
