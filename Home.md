@@ -40,7 +40,7 @@ Add following configuration to some server context in nginx.conf and start nginx
 ```nginx
 small_light on;
 location ~ small_light[^/]*/(.+)$ {
-i.e.    set $file $1;
+    set $file $1;
     rewrite ^ /$file;
 }
 ```
