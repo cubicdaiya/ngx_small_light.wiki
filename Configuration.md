@@ -110,6 +110,7 @@ when Content-Length is not set in response headers.
 |jpeghint|char|n|enable jpeg down scale|
 |angle|number|0|angle of rotation(90, 180, 270)|
 |progressive|char|n|make JPEG progressive|
+|rmprof|char|y|remove profile|
 
 Types of each parameter is following.
 
