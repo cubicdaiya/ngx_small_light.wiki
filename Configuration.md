@@ -90,7 +90,7 @@ when Content-Length is not set in response headers.
 |dw|coord|sw|destination width|
 |dh|coord|sh|destination height|
 |da|char|l|destination aspect ratio contol|
-|ds|char|n|destination scaling control|
+|ds|char|n|destination scaling control(s, n)|
 |cw|number||canvas width|
 |ch|number||canvas height|
 |cc|color|000000|canvas color|
