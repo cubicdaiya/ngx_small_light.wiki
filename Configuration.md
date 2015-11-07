@@ -21,7 +21,7 @@ server {
 
 ### small_light
 
-|Syntax |small_light on OR off|
+|Syntax |small_light on &#124; off|
 |---------|-----------|
 |Default|off|
 |Context|server|
@@ -30,7 +30,7 @@ This directive sets whether ngx_small_light is enabled in a server context.
 
 ### small_light_getparam_mode
 
-|Syntax |small_light_getparam_mode on OR off|
+|Syntax |small_light_getparam_mode on &#124; off|
 |---------|-----------|
 |Default|off|
 |Context|server|
