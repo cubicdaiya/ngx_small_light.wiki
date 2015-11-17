@@ -106,7 +106,7 @@ when Content-Length is not set in response headers.
 |blur|string||radius,sigma|
 |embedicon|string||embedded icon file in 'small_light_material_dir'|
 |ix|number|0|embedded icon x coordinate|
-|iw|number|0|embedded icon y coordinate|
+|iy|number|0|embedded icon y coordinate|
 |jpeghint|char|n|enable jpeg hinting|
 |cmyk2rgb|char|n|convert colorspace from CMYK to sRGB|
 |angle|number|0|angle of rotation(90, 180, 270)|
